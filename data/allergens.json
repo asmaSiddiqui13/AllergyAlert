@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Peanut",
+    "aliases": ["peanut", "peanuts", "groundnut", "arachis"],
+    "category": "nut"
+  },
+  {
+    "name": "Milk",
+    "aliases": ["milk", "whey", "casein", "lactose", "butter", "cheese"],
+    "category": "dairy"
+  },
+  {
+    "name": "Soy",
+    "aliases": ["soy", "soya", "soybean", "soy lecithin"],
+    "category": "legume"
+  },
+  {
+    "name": "Wheat",
+    "aliases": ["wheat", "gluten", "maida", "atta"],
+    "category": "grain"
+  },
+  {
+    "name": "Egg",
+    "aliases": ["egg", "albumin", "ovalbumin"],
+    "category": "protein"
+  },
+  {
+    "name": "Sesame",
+    "aliases": ["sesame", "til", "tahini"],
+    "category": "seed"
+  },
+  {
+    "name": "Shellfish",
+    "aliases": ["shrimp", "prawn", "crab", "lobster"],
+    "category": "seafood"
+  }
+]

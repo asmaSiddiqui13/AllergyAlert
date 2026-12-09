@@ -1,0 +1,34 @@
+{
+  "peanut": {
+    "related": ["almond", "cashew", "walnut", "pistachio", "hazelnut"],
+    "reason": "Protein similarity among nuts and legumes"
+  },
+  "milk": {
+    "related": ["whey", "casein", "lactose", "buttermilk", "cream"],
+    "reason": "Milk protein and lactose derivatives"
+  },
+  "soy": {
+    "related": [
+      "soy lecithin",
+      "textured vegetable protein",
+      "hydrolyzed soy protein"
+    ],
+    "reason": "Soy protein derivatives used as additives"
+  },
+  "wheat": {
+    "related": ["barley", "rye", "oats", "semolina"],
+    "reason": "Gluten-containing grains"
+  },
+  "egg": {
+    "related": ["albumin", "ovalbumin", "egg powder"],
+    "reason": "Egg protein derivatives"
+  },
+  "sesame": {
+    "related": ["tahini", "sesame oil"],
+    "reason": "Sesame seed derivatives"
+  },
+  "shellfish": {
+    "related": ["shrimp paste", "fish sauce"],
+    "reason": "Seafood cross-contact and shared proteins"
+  }
+}

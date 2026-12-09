@@ -1,0 +1,23 @@
+{
+  "milk": {
+    "replacements": ["almond milk", "oat milk", "coconut milk", "rice milk"],
+    "safe_for": ["dairy-free", "lactose-intolerant"]
+  },
+  "peanut": {
+    "replacements": ["sunflower seed butter", "pumpkin seed butter"],
+    "safe_for": ["nut-free"]
+  },
+  "soy": {
+    "replacements": ["coconut aminos", "sunflower oil"],
+    "safe_for": ["soy-free"]
+  },
+  "wheat": {
+    "replacements": ["rice flour", "almond flour", "coconut flour", "quinoa"],
+    "safe_for": ["gluten-free"]
+  },
+  "egg": {
+    "replacements": ["flax egg", "chia egg", "applesauce", "banana"],
+    "safe_for": ["egg-free"]
+  }
+}
+ 
